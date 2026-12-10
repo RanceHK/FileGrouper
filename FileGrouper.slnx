@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="FileGrouper.App/FileGrouper.App.csproj" />
+  <Project Path="FileGrouper.Core/FileGrouper.Core.csproj" />
+  <Project Path="FileGrouper.Tests/FileGrouper.Tests.csproj" />
+</Solution>
